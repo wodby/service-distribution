@@ -7,7 +7,7 @@ scalable: true
 options:
 - version: '3.1'
   tag: '3.1.5'
-  digest: sha256:4462e9291b968e7103f505f94c7613450e6939a5e74809470b3984353f116e8e
+  digest: sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586
   default: true
 
 endpoints:
